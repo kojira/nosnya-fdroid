@@ -144,6 +144,17 @@ def make_public(repo, into):
     (into / ".nojekyll").touch()
 
 
+def listed_files(node):
+    """Every file entry (name and sha256) in index-v2."""
+    if isinstance(node, dict):
+        if isinstance(node.get("name"), str) and "sha256" in node:
+            yield node
+        node = list(node.values())
+    if isinstance(node, list):
+        for value in node:
+            yield from listed_files(value)
+
+
 def verify(public, builds):
     """Check public/ the way a client would, then look for secrets."""
     repo = public / "repo"
@@ -155,6 +166,11 @@ def verify(public, builds):
     data = json.loads(v2.read_text())
     check(data["repo"]["address"] == REPO_URL, "wrong repository address")
     check(set(data["packages"]) == {PACKAGE}, f"packages: {list(data['packages'])}")
+
+    for f in listed_files(data):
+        path = repo / f["name"].lstrip("/")
+        check(path.is_file(), f"{f['name']} is in the index but missing")
+        check(sha256(path) == f["sha256"], f"{f['name']} differs from the index")
 
     package = data["packages"][PACKAGE]
     for field in ("name", "summary", "description"):
@@ -211,6 +227,8 @@ def main():
     shutil.copytree(FDROID, work)
     repo = work / "repo"
     repo.mkdir(exist_ok=True)
+    # fdroid update copies the images again; with old copies present it lists names it then deletes
+    shutil.rmtree(repo / PACKAGE, ignore_errors=True)
     (work / "config.yml").chmod(0o600)
 
     apk, entry = fetch(tag, BUILD / "download")
