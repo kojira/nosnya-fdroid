@@ -1,0 +1,6 @@
+- Introduction for newcomers: create an account with a name, a password and secret emoji, or look around first
+- Long posts are folded, with a button to show the rest
+- Faster scrolling and less work in the background
+- You can show your secret key (nsec) in the account settings
+- Licenses of the included software are listed in the settings
+- Safer handling of maliciously crafted drawings, and a security fix in an included library

@@ -1,0 +1,24 @@
+Nosnya is an app for chatting with people on Nostr.
+
+Nostr is a social network that no single company runs. Your posts travel through servers called relays, which many different people run around the world. The same account works in other Nostr apps too.
+
+<b>What you can do</b>
+<ul>
+<li>Join public chat channels by topic, or make your own</li>
+<li>Read and write on a timeline, with replies, reactions and polls</li>
+<li>Draw pictures and compose music in the app, and post them</li>
+<li>Look around first without an account</li>
+<li>Mute people and words you do not want to see, and report posts</li>
+<li>Send small Bitcoin tips (Zaps) with your own wallet</li>
+</ul>
+
+<b>Your account</b>
+You can start with an account name, a password and a few secret emoji. No email address is needed. Nobody can recover them for you, so write them down and keep them safe. You can also log in with a signer app such as Amber.
+
+<b>Good to know</b>
+<ul>
+<li>Posts are public. Even after you delete one, some relays may keep it.</li>
+<li>The developer does not collect usage data, show ads or track you.</li>
+<li>The Android version has no push notifications.</li>
+<li>Needs Android 10 or later on a 64-bit ARM (arm64) device.</li>
+</ul>

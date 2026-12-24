@@ -1,0 +1,6 @@
+NonFreeAdd:
+  name: 自由でないアプリの紹介
+  description: 自由ソフトウェアでないアプリを紹介しています
+NonFreeNet:
+  name: 自由でないネットワークサービス
+  description: 自由でないネットワークサービスを紹介しているか、それに頼っています

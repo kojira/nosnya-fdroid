@@ -1,0 +1,22 @@
+AntiFeatures:
+  NonFreeAdd:
+    en-US: The wallet settings list some non-free wallet apps, such as Strike and Cash App. None of them is needed.
+    ja: ウォレットの設定に、Strike や Cash App など、自由ソフトウェアでないウォレットアプリの名前も並びます。どれも、なくても使えます。
+  NonFreeNet:
+    en-US: When a post links to X, the app asks X for a preview. You can turn link previews off in the settings.
+    ja: 投稿に X へのリンクがあると、プレビューを X から取ります。リンクのプレビューは設定で切れます。
+Categories:
+  - Messaging
+  - Social Network
+License: MIT
+AuthorName: kojira
+SourceCode: https://github.com/kojira/nosnya
+IssueTracker: https://github.com/kojira/nosnya/issues
+Changelog: https://github.com/kojira/nosnya/releases
+AllowedAPKSigningKeys: fc82bea9724e46781eb3e53df5a400883a2260fa132a4c7bcc6fd836f0653e88
+Builds:
+  - versionName: 0.3.0
+    versionCode: 6
+    commit: 728e33a21fd38fbe85b034666dcf695f150098c5
+CurrentVersion: 0.3.0
+CurrentVersionCode: 6

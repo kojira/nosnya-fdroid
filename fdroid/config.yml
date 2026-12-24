@@ -1,0 +1,10 @@
+# No secrets here: the passwords come from the environment, set by scripts/add-release.py.
+repo_url: https://kojira.github.io/nosnya-fdroid/repo
+repo_name: Nosnya
+repo_description: Official releases of Nosnya, a Nostr chat app. The APKs are the same files as on GitHub.
+repo_icon: icon.png
+archive_older: 0
+keystore: ~/nosnya-keys/fdroid/index.p12
+repo_keyalias: nosnya-fdroid
+keystorepass: {env: FDROID_KEY_STORE_PASS}
+keypass: {env: FDROID_KEY_STORE_PASS}
