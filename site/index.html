@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>のすにゃ F-Droid リポジトリ / Nosnya F-Droid repository</title>
+<link rel="icon" href="repo/icons/icon.png">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font: 1rem/1.7 system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 1rem; }
+header img { width: 4rem; border-radius: .9rem; }
+h1 { font-size: 1.3rem; line-height: 1.4; margin: 0; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; }
+.button { display: inline-block; padding: .7rem 1.2rem; border-radius: .6rem; background: #5b3fa8; color: #fff; text-decoration: none; font-weight: 600; }
+.qr { display: block; width: 14rem; max-width: 100%; background: #fff; border-radius: .6rem; margin: 1rem 0; }
+code { font-size: .9rem; overflow-wrap: anywhere; }
+.box { padding: .8rem 1rem; border: 1px solid #8886; border-radius: .6rem; }
+.box p { margin: 0 0 .5rem; } .box p:last-child { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+<img src="repo/icons/icon.png" alt="">
+<h1>のすにゃ F-Droid リポジトリ<br><span lang="en">Nosnya F-Droid repository</span></h1>
+</header>
+
+<h2>F-Droid で入れる</h2>
+<p>先に <a href="https://f-droid.org/ja/">F-Droid</a> アプリを入れてください。登録すると、のすにゃを入れて、新しい版に更新できます。Android 10 以降の arm64 の端末が必要です。</p>
+<p><a class="button" href="{{APP_LINK}}">F-Droid に登録する</a></p>
+<p>ボタンで開かないときは、F-Droid の「リポジトリ」の画面（最初の画面の右上のアイコン。古い版では「設定」の中）で「＋」を押し、下の QR コードを読み取るか、URL を入れてください。登録したら「のすにゃ」を検索します。</p>
+
+<h2 lang="en">Install with F-Droid</h2>
+<div lang="en">
+<p>Install the <a href="https://f-droid.org/">F-Droid</a> app first. Once you add this repository, you can install Nosnya and get its updates. You need Android 10 or later on an arm64 device.</p>
+<p><a class="button" href="{{APP_LINK}}">Add to F-Droid</a></p>
+<p>If the button does not open F-Droid, open Repositories in F-Droid (the icon at the top right of the first screen; in Settings on older versions), tap +, then scan the QR code or enter the URL. After adding it, search for Nosnya.</p>
+</div>
+
+<img class="qr" src="qr.svg" alt="QR: {{URL}}">
+<div class="box">
+<p>URL<br><code>{{URL}}</code></p>
+<p>指紋 / Fingerprint (SHA-256)<br><code>{{FINGERPRINT}}</code></p>
+</div>
+
+<h2>指紋の確かめ方</h2>
+<p>指紋は、一覧に署名した鍵の目印です。F-Droid のリポジトリの画面に出る指紋が、上のものと、<a href="https://github.com/kojira/nosnya-fdroid#readme">GitHub の README</a> にあるものの両方と同じなら本物です。違うときは登録しないでください。上のボタンと QR コードには指紋が入っていて、違えば F-Droid が登録を止めます。</p>
+
+<h2 lang="en">Checking the fingerprint</h2>
+<p lang="en">The fingerprint identifies the key that signs the app list. The one F-Droid shows on the repository screen should match both the one above and the one in the <a href="https://github.com/kojira/nosnya-fdroid#readme">README on GitHub</a>. If it differs, do not add the repository. The button and the QR code include the fingerprint, so F-Droid refuses a repository that does not match.</p>
+
+<p><a href="https://github.com/kojira/nosnya">ソース / Source</a> · <a href="https://github.com/kojira/nosnya/issues">問い合わせ / Issues</a></p>
+</body>
+</html>
