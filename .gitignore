@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+# built by scripts/add-release.py; APKs never go into git history on main
+/fdroid/repo/
+/public/
+/build/
+# never commit keys
+*.p12
+*.jks
+*.pass
+*.key

@@ -1,0 +1,11 @@
+[project]
+name = "nosnya-fdroid"
+version = "0"
+description = "F-Droid repository for Nosnya"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fdroidserver==2.4.6"]
+
+[tool.uv]
+package = false
+# nothing published after this date is installed
+exclude-newer = "2026-12-17T00:00:00Z"
