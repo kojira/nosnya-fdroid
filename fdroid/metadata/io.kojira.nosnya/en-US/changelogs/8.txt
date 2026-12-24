@@ -1,0 +1,6 @@
+- Attach up to 10 photos and videos to a post. If some fail to send, retry or remove just those
+- Posts with five or more pictures and videos show them in a two-column grid
+- Names of people mentioned in posts and quotes are shown
+- SVG pictures stay sharp when opened full screen
+- Changed names and icons show up when you return to Home
+- Android 11 and older: pictures meant to be blurred are covered in gray
