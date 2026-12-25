@@ -21,5 +21,8 @@ Builds:
   - versionName: 0.4.0
     versionCode: 8
     commit: 7870d2071e7720441e0666ac822df67fbfd7bc42
-CurrentVersion: 0.4.0
-CurrentVersionCode: 8
+  - versionName: 0.5.0
+    versionCode: 9
+    commit: cf3cbdacc1ea2236bd74b3e1c61469a77034047c
+CurrentVersion: 0.5.0
+CurrentVersionCode: 9

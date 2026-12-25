@@ -1,0 +1,6 @@
+- NIP-05 addresses are checked and show whether they match the person
+- Badges on profiles. Choose which of your own to wear, and make and give badges
+- Tapping a person's icon in a channel opens their profile
+- Posting photos waits up to 20 seconds for the server to have them, and "file not found" pictures are replaced once the photo is there
+- Keyboards are asked not to learn what you type in fields for keys and passwords
+- Small fixes in the music and drawing editors
