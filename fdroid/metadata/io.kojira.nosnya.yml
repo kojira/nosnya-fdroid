@@ -15,14 +15,14 @@ IssueTracker: https://github.com/kojira/nosnya/issues
 Changelog: https://github.com/kojira/nosnya/releases
 AllowedAPKSigningKeys: fc82bea9724e46781eb3e53df5a400883a2260fa132a4c7bcc6fd836f0653e88
 Builds:
-  - versionName: 0.3.0
-    versionCode: 6
-    commit: 728e33a21fd38fbe85b034666dcf695f150098c5
   - versionName: 0.4.0
     versionCode: 8
     commit: 7870d2071e7720441e0666ac822df67fbfd7bc42
   - versionName: 0.5.0
     versionCode: 9
     commit: cf3cbdacc1ea2236bd74b3e1c61469a77034047c
-CurrentVersion: 0.5.0
-CurrentVersionCode: 9
+  - versionName: 0.6.0
+    versionCode: 13
+    commit: ebf1102752cd14d4e8da859ffe6ef804bd9f6fc7
+CurrentVersion: 0.6.0
+CurrentVersionCode: 13

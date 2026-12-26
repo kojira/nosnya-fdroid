@@ -1,0 +1,7 @@
+- Limit re-sharing of a post (NIP-70) by holding the send button, or always with a new setting
+- Relays that require a login (NIP-42) can be used. The app logs in only when a relay asks
+- Custom emoji can be used as stamps on photos
+- A selected stamp has a delete button; hold a stamp to duplicate or delete it
+- Small fixes in the photo editor
+- Turning the relay cluster on or off takes effect right away
+- Approvals waiting in your signer app are shown above the text field
