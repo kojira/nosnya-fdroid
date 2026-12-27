@@ -1,0 +1,2 @@
+- Posts someone pinned to their profile are shown there (NIP-51)
+- Pin your own posts to your profile, or unpin them, from the post's … menu
