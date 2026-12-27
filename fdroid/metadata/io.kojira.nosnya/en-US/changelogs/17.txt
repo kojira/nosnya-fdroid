@@ -1,0 +1,3 @@
+- A post's screen shows the whole conversation, from the first post to every nested reply
+- The clock button next to a post's date opens the timeline around that moment
+- The preview in a reply no longer shows text that is behind a content warning
