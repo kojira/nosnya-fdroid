@@ -1,0 +1,5 @@
+- Zap notifications show who sent the Zap, the amount, the comment and the post. Several Zaps on one post are grouped with their total
+- An opened post shows its Zap total. Hold it to see who zapped and how much
+- Zaps whose receipts do not check out are not counted
+- Images can be pasted from the clipboard or the keyboard into every text field that takes photos
+- Attached photos and the reply target are kept when the screen rotates
