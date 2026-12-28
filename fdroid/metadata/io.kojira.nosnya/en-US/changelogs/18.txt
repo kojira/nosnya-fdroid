@@ -1,0 +1,1 @@
+- Posts with five or more pictures show them in three columns on phones, and more on tablets
