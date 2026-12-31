@@ -1,0 +1,6 @@
+- Push notifications for replies, mentions, reactions, reposts and the channels, people and keywords you choose. Needs an app that supports UnifiedPush, such as ntfy
+- Your own statistics, from the chart icon on your profile
+- Save pictures and videos from full screen to the device
+- Old posts are cleared from the cache automatically, so the app keeps working when it is full
+- Lower memory use
+- The terms now cover push notifications and ask for your consent again
