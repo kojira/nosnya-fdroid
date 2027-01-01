@@ -1,0 +1,8 @@
+- The ♪ button puts the song you are listening to into your post. Needs notification access; your notifications are not read
+- Show that song on your profile (off at first)
+- Songs and statuses next to names (off at first); tap a song for details
+- Edit your own status
+- Muted posts no longer show through in reposts, quotes and replies
+- Unmuting keeps the posts you are reading in the list
+- Text right after a mention is no longer lost
+- The channel list shows mentions as names

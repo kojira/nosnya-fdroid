@@ -20,5 +20,6 @@ You can start with an account name, a password and a few secret emoji. No email 
 <li>Posts are public. Even after you delete one, some relays may keep it.</li>
 <li>The developer does not collect usage data, show ads or track you.</li>
 <li>Push notifications need an app that supports UnifiedPush, such as ntfy. Google services are not used for them.</li>
+<li>Showing the song you are listening to needs the “notification access” permission. It is used only to learn what is playing; your notifications are not read. Nothing needs to be allowed if you do not use it.</li>
 <li>Needs Android 10 or later on a 64-bit ARM (arm64) device.</li>
 </ul>
